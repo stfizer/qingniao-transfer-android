@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Android 8/9 默认保存位置在公共“下载”目录（Download/青鸟快传/），只暴露该目录供 FileProvider 共享 -->
+    <external-path
+        name="external_download"
+        path="Download/" />
+</paths>

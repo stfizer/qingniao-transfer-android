@@ -1,0 +1,19 @@
+# 本机 Android SDK 路径（随机器不同，不提交）
+local.properties
+
+# Gradle / 构建产物
+.gradle/
+build/
+app/build/
+captures/
+
+# 发布签名密钥与口令（绝对不要提交）
+keystore/
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store

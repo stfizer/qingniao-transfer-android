@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_900">#064E4A</color>
+    <color name="teal_800">#075E59</color>
+    <color name="teal_700">#0A7A73</color>
+    <color name="teal_600">#0C8F87</color>
+    <color name="teal_500">#0FA99D</color>
+    <color name="teal_400">#23C2B3</color>
+    <color name="teal_300">#6FDACD</color>
+    <color name="teal_200">#A9EDE3</color>
+    <color name="teal_100">#D9F5F0</color>
+    <color name="teal_50">#EEF9F7</color>
+
+    <color name="ink">#102F2C</color>
+    <color name="ink_2">#234744</color>
+    <color name="muted">#637F7C</color>
+    <color name="muted_2">#8AA3A0</color>
+    <color name="line">#E1EEEB</color>
+    <color name="line_2">#D3E6E2</color>
+    <color name="bg">#F2F8F7</color>
+    <color name="white">#FFFFFF</color>
+    <color name="danger">#C74641</color>
+    <color name="danger_bg">#FFF5F4</color>
+    <color name="amber">#B17212</color>
+    <color name="amber_bg">#FFF7E7</color>
+    <color name="blue">#2471C8</color>
+    <color name="blue_bg">#E7F2FF</color>
+
+    <color name="white_92">#EBFFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_16">#29FFFFFF</color>
+    <color name="white_24">#3DFFFFFF</color>
+</resources>

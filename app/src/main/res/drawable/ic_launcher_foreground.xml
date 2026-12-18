@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="1.78"
+        android:translateY="1.78"
+        android:scaleX="0.102"
+        android:scaleY="0.102">
+        <!-- 白色纸飞机：发送 -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M782,222 L214,444 L482,532 Z" />
+        <path
+            android:fillColor="#FFD6F8F2"
+            android:pathData="M782,222 L482,532 L566,688 Z" />
+        <path
+            android:fillColor="#FF8FE9DD"
+            android:pathData="M482,532 L520,618 L566,688 Z" />
+        <!-- 浅青色返回箭头：接收 -->
+        <path
+            android:strokeColor="#FFA9F2E6"
+            android:strokeWidth="60"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:fillColor="#00000000"
+            android:pathData="M700,790 L332,790" />
+        <path
+            android:strokeColor="#FFA9F2E6"
+            android:strokeWidth="60"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:fillColor="#00000000"
+            android:pathData="M412,706 L326,790 L412,874" />
+    </group>
+</vector>
